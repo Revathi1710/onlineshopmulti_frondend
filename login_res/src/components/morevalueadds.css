@@ -1,0 +1,48 @@
+.more-value-adds {
+  background-color: #fff;
+  padding: 0px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.value-adds-grid {
+  display: grid;
+  grid-template-columns:repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.value-add-card {
+  background: #f9f9f9;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  color: #333;
+  border: 1px solid #e0e0e0;
+}
+
+.value-add-card:hover {
+  background-color: #fff;
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.icon-wrapper img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.value-add-card p {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.learn-more {
+  font-size: 14px;
+  color: #f36f21;
+  font-weight: 500;
+}

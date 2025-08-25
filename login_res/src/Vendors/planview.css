@@ -1,0 +1,41 @@
+.planview-banner {
+  background: linear-gradient(to right, #ff914d, #ff4d6d);
+  padding: 60px 0;
+  color: white;
+}
+
+.planview-details {
+  padding: 50px 0;
+}
+
+.plan-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.plan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+}
+
+.plan-price {
+  font-size: 28px;
+  font-weight: bold;
+  color: #f47521;
+}
+
+.plan-features ul {
+  padding-left: 20px;
+  margin-top: 20px;
+}
+
+.plan-features li {
+  font-size: 16px;
+  margin-bottom: 10px;
+}

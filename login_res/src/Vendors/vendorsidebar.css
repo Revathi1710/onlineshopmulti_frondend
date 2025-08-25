@@ -1,0 +1,279 @@
+/* Global Sources Sidebar */
+.global-sources-sidebar {
+  width: 70px;
+  min-width: 70px;
+  height: 100vh;
+  background: #fff;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 1000;
+  transition: width 0.3s ease;
+  overflow: visible;
+}
+
+.global-sources-sidebar:hover {
+  width: 280px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo Section */
+.sidebar-logo {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 15px;
+}
+
+.logo-image {
+  width: 40px;
+  height: auto;
+  transition: all 0.3s ease;
+}
+
+.global-sources-sidebar:hover .logo-image {
+  width: 50px;
+}
+
+/* Navigation */
+.sidebar-nav {
+  flex: 1;
+  padding: 20px 0;
+  overflow: visible;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Navigation Items */
+.nav-item {
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  color: #6b7280;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  min-height: 48px;
+}
+
+.nav-link:hover {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+/* Icon Container */
+.nav-icon-container {
+  width: 70px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.nav-icon {
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+
+/* Navigation Labels */
+.nav-label {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 0.3s ease;
+  margin-right: auto;
+}
+
+.global-sources-sidebar:hover .nav-label {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Chevron Icon */
+.chevron {
+  font-size: 12px;
+  margin-right: 15px;
+  opacity: 0;
+  transition: all 0.3s ease;
+  transform: translateX(-10px);
+}
+
+.global-sources-sidebar:hover .chevron {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.chevron.rotated {
+  transform: rotate(90deg);
+}
+
+.global-sources-sidebar:hover .chevron.rotated {
+  transform: rotate(90deg) translateY(0);
+}
+
+/* Active States */
+.nav-item.active .nav-link {
+  color: #3b82f6;
+ 
+}
+
+.nav-item.active .nav-link::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #3b82f6;
+}
+
+/* Hover Effect for Icon Container */
+.nav-link:hover .nav-icon-container {
+  background: rgba(59, 130, 246, 0.1);
+  border-radius: 8px;
+}
+
+.nav-item.active .nav-icon-container {
+  background: rgba(59, 130, 246, 0.15);
+  border-radius: 8px;
+}
+
+/* Notification Badge */
+.notification-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #ef4444;
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 10px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+}
+
+/* Submenu */
+.submenu {
+  position: absolute;
+  left: 70px;
+  top: 0;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  min-width: 220px;
+  padding: 8px 0;
+  z-index: 1001;
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+.global-sources-sidebar:hover .submenu {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: all;
+}
+
+.submenu-item {
+  list-style: none;
+}
+
+.submenu-link {
+  display: block;
+  padding: 10px 20px;
+  color: #6b7280;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.submenu-link:hover {
+  background: #f3f4f6;
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.submenu-item.active-sub .submenu-link {
+  background: #eff6ff;
+  color: #3b82f6;
+  font-weight: 500;
+}
+
+/* Bottom Section */
+.sidebar-bottom {
+  border-top: 1px solid #e5e7eb;
+  padding: 15px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .global-sources-sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+  
+  .global-sources-sidebar.mobile-open {
+    transform: translateX(0);
+  }
+  
+  .global-sources-sidebar:hover {
+    width: 70px;
+  }
+}
+
+/* Smooth Animations */
+.nav-item,
+.nav-link,
+.nav-icon,
+.nav-label {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Focus States for Accessibility */
+.nav-link:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Custom Scrollbar */
+.sidebar-nav::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar-nav::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar-nav::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 2px;
+}
+
+.sidebar-nav::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}

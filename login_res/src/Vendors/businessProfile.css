@@ -1,0 +1,16 @@
+.formbusiness{
+  width:  100%;
+}
+.business-container-box{
+  width: 100%;
+}
+.sidecontent-head {
+  padding: 7px 0 7px 16px;
+  line-height: 1.143;
+  transition: color 0.3s;
+}
+
+.sidecontent-head.active {
+  color: var(--btn-color);
+  font-weight: 600;
+}

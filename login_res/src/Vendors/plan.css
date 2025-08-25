@@ -1,0 +1,141 @@
+.membership-banner {
+  background: url('../icons/upgradePlan.jpg') no-repeat center center/cover;
+  padding: 200px 0;
+  color: white;
+}
+
+.plan-section {
+  background-color: #f8f9fa;
+  padding: 60px 0;
+}
+
+.plan-card {
+background-color: #fff;
+    border-radius: 24px;
+    box-shadow: 10px 10px 70px #8db5f033;
+   
+  padding: 25px;
+
+  transition: 0.3s;
+  height: 100%;
+      background: linear-gradient(109deg, #f3dbd1, #fff8f5 20.35%, #f3dbd1 40%, #fff8f5 60%, #f3dbd1 80%, #fff8f5);
+    background-size: 200% auto;
+    transition: all .5s;
+}
+
+.plan-card:hover,
+.plan-card.active {
+  border-color: var(--btn-color);
+  box-shadow: 0 0 10px rgba(244, 117, 33, 0.3);
+}
+
+.plan-title {
+    font-family: Roboto, Arial, PingFang SC, Microsoft YaHei, sans-serif;
+  color: #333;
+  font-size: 26px;
+        line-height: 36px;
+}
+
+.plan-price {
+  font-size: 32px;
+
+  margin: 10px 0;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.plan-features li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+
+.bg-color-1 {
+  background:  linear-gradient(109deg, #f3dbd1, #fff8f5 20.35%, #f3dbd1 40%, #fff8f5 60%, #f3dbd1 80%, #fff8f5);
+  color:#2d2d2d;
+}
+.bg-color-1 .plan-price{
+  color:#2d2d2d;
+
+}
+.bg-color-1 .plan-btn{
+   background-color:#2d2d2d;
+  color:white;
+}
+.bg-color-2 {
+   background: linear-gradient(135deg, #f3f1d1, #fefdf5 20.35%, #f3f1d1 40%, #fefdf5 60%, #f3f1d1 80%, #fefdf5);
+}
+.bg-color-2 .plan-price{
+  color:#4e4900;
+
+}
+.bg-color-2 .plan-btn{
+   background-color:#4e4900;
+  color:white;
+}
+.bg-color-3 {
+background: linear-gradient(109deg, #cac6f7, #f1f0fc 20.35%, #d4d0ff 40%, #f1f0fc 60%, #cac6f7 80%, #f1f0fc);
+}
+.bg-color-3 .plan-price{
+  color:#0a1255;
+
+}
+.bg-color-3 .plan-btn{
+   background-color:#0a1255;
+  color:white;
+}
+.bg-color-4 {
+  background: linear-gradient(135deg, #e0f3d1, #f9fff5 20.35%, #e0f3d1 40%, #f9fff5 60%, #e0f3d1 80%, #f9fff5);
+}
+.bg-color-4 .plan-price{
+  color:#347600;
+
+}
+.bg-color-4 .plan-btn{
+   background-color:#347600;
+  color:white;
+}
+.bg-color-5 {
+    background: linear-gradient(135deg, #d1e8f3, #f5fcff 20.35%, #d1e8f3 40%, #f5fcff 60%, #d1e8f3 80%, #f5fcff);
+}
+.bg-color-5 .plan-price{
+  color:#005f8d;
+
+}
+.bg-color-5 .plan-btn{
+   background-color:#005f8d;
+  color:white;
+}
+
+.plan-card {
+  border-radius: 24px;
+  box-shadow: 10px 10px 70px #8db5f033;
+  padding: 25px;
+  color: #333;
+  transition: 0.3s;
+  height: 100%;
+}
+
+.plan-card h4,
+.plan-card h2 {
+ 
+}
+
+.plan-btn {
+ 
+ 
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 15px;
+  transition: 0.3s ease;
+}
+
+.plan-btn:hover {
+  background-color: #333;
+  color: #fff;
+}
